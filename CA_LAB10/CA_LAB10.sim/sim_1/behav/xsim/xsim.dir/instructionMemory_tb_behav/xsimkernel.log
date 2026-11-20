@@ -2,3 +2,6 @@ Running: xsim.dir/instructionMemory_tb_behav/xsimk.exe -simmode gui -wdb instruc
 Design successfully loaded
 Design Loading Memory Usage: 6492 KB (Peak: 6492 KB)
 Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 7240 KB (Peak: 7240 KB)
+Simulation CPU Usage: 31 ms

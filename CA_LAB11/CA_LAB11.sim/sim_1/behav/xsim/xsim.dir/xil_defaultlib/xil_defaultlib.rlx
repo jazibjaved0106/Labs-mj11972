@@ -1,0 +1,12 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sim_1/new/Task1_tb.v,1794983525,verilog,,,,Task1_tb,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/PCDatapath.v,1794387610,verilog,,D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ProgramCounter.v,,PCDatapath,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ProgramCounter.v,1794387644,verilog,,D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/branchAdder.v,,ProgramCounter,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/branchAdder.v,1794387641,verilog,,D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/immGen.v,,branchAdder,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/immGen.v,1794387638,verilog,,D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/mux2.v,,immGen,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/mux2.v,1795175230,verilog,,D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/pcAdder.v,,mux2,,,,,,,,
+D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/pcAdder.v,1794387642,verilog,,D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sim_1/new/Task1_tb.v,,pcAdder,,,,,,,,

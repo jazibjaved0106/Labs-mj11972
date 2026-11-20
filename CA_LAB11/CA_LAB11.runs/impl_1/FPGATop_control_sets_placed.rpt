@@ -1,0 +1,114 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Fri Nov 20 17:23:21 2026
+| Host         : DESKTOP-D39TUBP running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file FPGATop_control_sets_placed.rpt
+| Design       : FPGATop
+| Device       : xc7a35t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    36 |
+|    Minimum number of control sets                        |    36 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |     5 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    36 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     0 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |    36 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              67 |           25 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |            1008 |          460 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------------+------------------------------------+------------------+------------------+----------------+--------------+
+|      Clock Signal      |            Enable Signal           | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++------------------------+------------------------------------+------------------+------------------+----------------+--------------+
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/mem_reg_0_255_0_0_i_18_0[0] | pbin_IBUF        |                7 |             16 |         2.29 |
+|  clk_IBUF_BUFG         |                                    | pbin_IBUF        |               12 |             27 |         2.25 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_0[0]       | pbin_IBUF        |               16 |             32 |         2.00 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/E[0]                        | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_16[0]      | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_21[0]      | pbin_IBUF        |               15 |             32 |         2.13 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_22[0]      | pbin_IBUF        |               15 |             32 |         2.13 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_19[0]      | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_25[0]      | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_15[0]      | pbin_IBUF        |               17 |             32 |         1.88 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_27[0]      | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_3[0]       | pbin_IBUF        |               15 |             32 |         2.13 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_8[0]       | pbin_IBUF        |               17 |             32 |         1.88 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_9[0]       | pbin_IBUF        |               14 |             32 |         2.29 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_26[0]      | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_13[0]      | pbin_IBUF        |               16 |             32 |         2.00 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_23[0]      | pbin_IBUF        |               15 |             32 |         2.13 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[0]__2_1[0]       | pbin_IBUF        |               16 |             32 |         2.00 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_2[0]       | pbin_IBUF        |               16 |             32 |         2.00 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_4[0]       | pbin_IBUF        |               12 |             32 |         2.67 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_18[0]      | pbin_IBUF        |               11 |             32 |         2.91 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_10[0]      | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_5[0]       | pbin_IBUF        |               13 |             32 |         2.46 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_7[0]       | pbin_IBUF        |               16 |             32 |         2.00 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[0]__2_0[0]       | pbin_IBUF        |               14 |             32 |         2.29 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_14[0]      | pbin_IBUF        |               11 |             32 |         2.91 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_17[0]      | pbin_IBUF        |               19 |             32 |         1.68 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_20[0]      | pbin_IBUF        |               12 |             32 |         2.67 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_24[0]      | pbin_IBUF        |               21 |             32 |         1.52 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_11[0]      | pbin_IBUF        |               21 |             32 |         1.52 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[0]__2_2[0]       | pbin_IBUF        |               15 |             32 |         2.13 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_1[0]       | pbin_IBUF        |               14 |             32 |         2.29 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/PC_reg_rep[1]__1_6[0]       | pbin_IBUF        |               11 |             32 |         2.91 |
+|  PC_reg_rep[7]_i_2_n_0 |                                    | pbin_IBUF        |               13 |             40 |         3.08 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/mem_reg_0_255_0_0_i_19_1    |                  |               32 |            128 |         4.00 |
+|  PC_reg_rep[7]_i_2_n_0 | cpu/pc/mem_reg_0_255_0_0_i_19_0    |                  |               32 |            128 |         4.00 |
++------------------------+------------------------------------+------------------+------------------+----------------+--------------+
+
+
