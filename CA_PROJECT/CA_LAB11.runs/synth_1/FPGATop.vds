@@ -1,0 +1,312 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Wed Dec  2 12:59:18 2026
+# Process ID: 12292
+# Current directory: D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.runs/synth_1
+# Command line: vivado.exe -log FPGATop.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FPGATop.tcl
+# Log file: D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.runs/synth_1/FPGATop.vds
+# Journal file: D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source FPGATop.tcl -notrace
+Command: synth_design -top FPGATop -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14524
+WARNING: [Synth 8-2611] redeclaration of ansi port ALUCtrl is not allowed [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ALUControl.v:30]
+WARNING: [Synth 8-2611] redeclaration of ansi port PC is not allowed [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ProgramCounter.v:29]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1015.918 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FPGATop' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/FPGATop.v:23]
+INFO: [Synth 8-6157] synthesizing module 'debouncer' [D:/debouncer.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer' (1#1) [D:/debouncer.v:13]
+INFO: [Synth 8-6157] synthesizing module 'clock_divider' [D:/clock_divider.v:13]
+	Parameter MAX_COUNT bound to: 49 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clock_divider' (2#1) [D:/clock_divider.v:13]
+INFO: [Synth 8-6157] synthesizing module 'TopLevelProcessor' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/TopLevelProcessor.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ProgramCounter' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ProgramCounter.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ProgramCounter' (3#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ProgramCounter.v:23]
+INFO: [Synth 8-6157] synthesizing module 'pcAdder' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/pcAdder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'pcAdder' (4#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/pcAdder.v:23]
+INFO: [Synth 8-6157] synthesizing module 'branchAdder' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/branchAdder.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'branchAdder' (5#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/branchAdder.v:22]
+INFO: [Synth 8-6157] synthesizing module 'BranchControl' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/BranchControl.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'BranchControl' (6#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/BranchControl.v:28]
+INFO: [Synth 8-6157] synthesizing module 'mux2' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/mux2.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'mux2' (7#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/mux2.v:4]
+INFO: [Synth 8-6157] synthesizing module 'instructionMemory' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/instructionMemory.v:23]
+	Parameter OPERAND_LENGTH bound to: 31 - type: integer 
+INFO: [Synth 8-3876] $readmem data file 'programproject.mem' is read successfully [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/instructionMemory.v:37]
+INFO: [Synth 8-6155] done synthesizing module 'instructionMemory' (8#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/instructionMemory.v:23]
+INFO: [Synth 8-6157] synthesizing module 'MainControl' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/MainControl.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'MainControl' (9#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/MainControl.v:23]
+INFO: [Synth 8-6157] synthesizing module 'ALUControl' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ALUControl.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ALUControl' (10#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ALUControl.v:23]
+INFO: [Synth 8-6157] synthesizing module 'RegisterFile' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/RegisterFile.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'RegisterFile' (11#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/RegisterFile.v:3]
+INFO: [Synth 8-6157] synthesizing module 'immGen' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/immGen.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'immGen' (12#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/immGen.v:3]
+INFO: [Synth 8-6157] synthesizing module 'ALU' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ALU.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ALU' (13#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/ALU.v:23]
+INFO: [Synth 8-6157] synthesizing module 'addressDecoderTop' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/addressDecoderTop.v:23]
+INFO: [Synth 8-6157] synthesizing module 'AddressDecoder' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/AddressDecoder.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'AddressDecoder' (14#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/AddressDecoder.v:23]
+INFO: [Synth 8-6157] synthesizing module 'DataMemory' [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/DataMemory.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'DataMemory' (15#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/DataMemory.v:23]
+INFO: [Synth 8-6157] synthesizing module 'leds' [D:/leds.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'leds' (16#1) [D:/leds.v:13]
+INFO: [Synth 8-6157] synthesizing module 'switches' [D:/switches.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'switches' (17#1) [D:/switches.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'addressDecoderTop' (18#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/addressDecoderTop.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'TopLevelProcessor' (19#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/TopLevelProcessor.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'FPGATop' (20#1) [D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.srcs/sources_1/new/FPGATop.v:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1015.918 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1015.918 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1015.918 ; gain = 0.000
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.044 . Memory (MB): peak = 1015.918 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/CA_LABS/Labs-mj11972/CA_Lab05/CA_Lab.srcs/constrs_1/new/top_fsm_system.xdc]
+Finished Parsing XDC File [D:/CA_LABS/Labs-mj11972/CA_Lab05/CA_Lab.srcs/constrs_1/new/top_fsm_system.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/CA_LABS/Labs-mj11972/CA_Lab05/CA_Lab.srcs/constrs_1/new/top_fsm_system.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/FPGATop_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/FPGATop_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1044.184 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1044.184 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1044.184 ; gain = 28.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1044.184 ; gain = 28.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1044.184 ; gain = 28.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1044.184 ; gain = 28.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   3 Input   32 Bit       Adders := 1     
+	   2 Input   26 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 33    
+	               26 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 9     
+	  33 Input   32 Bit        Muxes := 2     
+	   6 Input   32 Bit        Muxes := 1     
+	   2 Input   26 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 1     
+	 257 Input    8 Bit        Muxes := 4     
+	   4 Input    3 Bit        Muxes := 1     
+	   7 Input    3 Bit        Muxes := 1     
+	   6 Input    3 Bit        Muxes := 1     
+	   9 Input    2 Bit        Muxes := 1     
+	   5 Input    2 Bit        Muxes := 1     
+	   3 Input    1 Bit        Muxes := 1     
+	   9 Input    1 Bit        Muxes := 8     
+	   2 Input    1 Bit        Muxes := 32    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:48 ; elapsed = 00:02:57 . Memory (MB): peak = 1054.988 ; gain = 39.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping	Report (see note below)
++------------+-------------------------------+-----------+----------------------+-----------------+
+|Module Name | RTL Object                    | Inference | Size (Depth x Width) | Primitives      | 
++------------+-------------------------------+-----------+----------------------+-----------------+
+|FPGATop     | cpu/memorySystem/dmem/mem_reg | Implied   | 512 x 32             | RAM256X1S x 64	 | 
++------------+-------------------------------+-----------+----------------------+-----------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:58 ; elapsed = 00:03:08 . Memory (MB): peak = 1054.988 ; gain = 39.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:16 ; elapsed = 00:03:26 . Memory (MB): peak = 1054.988 ; gain = 39.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping	Report
++------------+-------------------------------+-----------+----------------------+-----------------+
+|Module Name | RTL Object                    | Inference | Size (Depth x Width) | Primitives      | 
++------------+-------------------------------+-----------+----------------------+-----------------+
+|FPGATop     | cpu/memorySystem/dmem/mem_reg | Implied   | 512 x 32             | RAM256X1S x 64	 | 
++------------+-------------------------------+-----------+----------------------+-----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:32 ; elapsed = 00:03:43 . Memory (MB): peak = 1092.637 ; gain = 76.719
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:37 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:37 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:38 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:38 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:38 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:38 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     2|
+|2     |CARRY4    |    39|
+|3     |LUT1      |     2|
+|4     |LUT2      |   115|
+|5     |LUT3      |    83|
+|6     |LUT4      |    48|
+|7     |LUT5      |   217|
+|8     |LUT6      |  1067|
+|9     |MUXF7     |   273|
+|10    |MUXF8     |    33|
+|11    |RAM256X1S |    64|
+|12    |FDRE      |  1067|
+|13    |IBUF      |    18|
+|14    |OBUF      |    16|
++------+----------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:38 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:03:27 ; elapsed = 00:03:45 . Memory (MB): peak = 1098.129 ; gain = 53.945
+Synthesis Optimization Complete : Time (s): cpu = 00:03:38 ; elapsed = 00:03:48 . Memory (MB): peak = 1098.129 ; gain = 82.211
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.048 . Memory (MB): peak = 1110.172 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 409 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1110.172 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 64 instances were transformed.
+  RAM256X1S => RAM256X1S (MUXF7(x2), MUXF8, RAMS64E(x4)): 64 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+56 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:45 ; elapsed = 00:04:08 . Memory (MB): peak = 1110.172 ; gain = 94.254
+INFO: [Common 17-1381] The checkpoint 'D:/CA_LABS/Labs-mj11972/CA_LAB11/CA_LAB11.runs/synth_1/FPGATop.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file FPGATop_utilization_synth.rpt -pb FPGATop_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Dec  2 13:03:39 2026...
